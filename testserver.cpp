@@ -108,7 +108,7 @@ int main() {
     Navigator navigator;
     httplib::Server server;
 
-    if (!server.set_mount_point("/", "./frontend")) {
+    if (!server.set_mount_point("/", ".")) {
         cerr << "ERROR: frontend folder not found. Run from the project root.\n";
         return 1;
     }
